@@ -3,7 +3,7 @@
 from kutuphane.model.uye import Uye
 from kutuphane.model.kitap import Kitap
 from kutuphane.model.odunc import Odunc
-
+from kutuphane.cekirdek.arama import kitap_ara
 
 def menu_goster() -> None:
     """Ana menüyü ekrana yazdırır."""
@@ -12,6 +12,7 @@ def menu_goster() -> None:
     print("1 - Üyeleri listele")
     print("2 - Kitapları listele")
     print("3 - Ödünç kayıtlarını listele")
+    print("4 - Kitap ara")
     print("0 - Çıkış")
     print("================================================")
 
@@ -63,6 +64,19 @@ def menu_dongusu(
 
         elif secim == "3":
             oduncleri_goster(oduncler)
+
+        elif secim == "4":
+            aranan = input("Kitap adı veya yazar girin: ")
+
+            bulunanlar = kitap_ara(kitaplar, aranan)
+
+            if bulunanlar:
+                print("\n--- BULUNAN KİTAPLAR ---")
+
+                for kitap in bulunanlar:
+                    print(kitap.bilgileri_goster())
+            else:
+                print("Aradığınız kitap bulunamadı.")
 
         elif secim == "0":
             print("Kütüphane sisteminden çıkış yapılıyor...")
