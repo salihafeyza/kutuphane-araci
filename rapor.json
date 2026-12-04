@@ -1,0 +1,34 @@
+[
+    {
+        "odunc_id": "O01",
+        "uye_no": "U01",
+        "kitap_id": "K01",
+        "alis_tarihi": "2026-11-10",
+        "gecikme_gunu": 10,
+        "ceza_tl": "25.00"
+    },
+    {
+        "odunc_id": "O02",
+        "uye_no": "U02",
+        "kitap_id": "K02",
+        "alis_tarihi": "2026-11-20",
+        "gecikme_gunu": 0,
+        "ceza_tl": "0.00"
+    },
+    {
+        "odunc_id": "O03",
+        "uye_no": "U03",
+        "kitap_id": "K03",
+        "alis_tarihi": "2026-11-25",
+        "gecikme_gunu": 0,
+        "ceza_tl": "0.00"
+    },
+    {
+        "odunc_id": "O04",
+        "uye_no": "U04",
+        "kitap_id": "K04",
+        "alis_tarihi": "2026-12-01",
+        "gecikme_gunu": 0,
+        "ceza_tl": "0.00"
+    }
+]

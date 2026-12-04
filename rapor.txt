@@ -1,0 +1,30 @@
+KÜTÜPHANE ÖDÜNÇ RAPORU
+========================================
+Ödünç No: O01
+Üye No: U01
+Kitap ID: K01
+Alış Tarihi: 2026-11-10
+Gecikme: 10 gün
+Ceza: 25.00 TL
+----------------------------------------
+Ödünç No: O02
+Üye No: U02
+Kitap ID: K02
+Alış Tarihi: 2026-11-20
+Gecikme: 0 gün
+Ceza: 0.00 TL
+----------------------------------------
+Ödünç No: O03
+Üye No: U03
+Kitap ID: K03
+Alış Tarihi: 2026-11-25
+Gecikme: 0 gün
+Ceza: 0.00 TL
+----------------------------------------
+Ödünç No: O04
+Üye No: U04
+Kitap ID: K04
+Alış Tarihi: 2026-12-01
+Gecikme: 0 gün
+Ceza: 0.00 TL
+----------------------------------------
